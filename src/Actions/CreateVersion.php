@@ -12,10 +12,10 @@ use Rimba\Versioning\Enums\VersionStatus;
 use Rimba\Versioning\Models\Version;
 use Rimba\Versioning\Services\SemanticVersionService;
 
-final class CreateVersion
+final readonly class CreateVersion
 {
     public function __construct(
-        private readonly SemanticVersionService $semanticVersionService,
+        private SemanticVersionService $semanticVersionService,
     ) {}
 
     public function execute(
